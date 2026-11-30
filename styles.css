@@ -138,8 +138,8 @@ body {
 .etiqueta { font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; text-transform: uppercase; }
 
 .badge-PENDIENTE { background: #f1f5f9; color: #475569; }
-.badge-EN-PROCESO { background: #dbeafe; color: #1d4ed8; }
-.badge-REVISIÓN { background: #fef3c7; color: #b45309; }
+.badge-EN_PROCESO { background: #dbeafe; color: #1d4ed8; }
+.badge-REVISION { background: #fef3c7; color: #b45309; }
 .badge-HECHO { background: #d1fae5; color: #047857; }
 .badge-info { background: var(--color-primario-claro); color: var(--color-primario); }
 
